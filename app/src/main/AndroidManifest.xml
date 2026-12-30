@@ -77,6 +77,27 @@
             </intent-filter>
         </service>
 
+        <activity
+            android:name=".health.HealthActivity"
+            android:exported="false"
+            android:label="Health"
+            android:theme="@style/HealthTheme" />
+        <activity
+            android:name=".health.MetricActivity"
+            android:exported="false"
+            android:theme="@style/HealthTheme" />
+        <activity
+            android:name=".health.InsightsActivity"
+            android:exported="false"
+            android:theme="@style/HealthTheme" />
+        <activity
+            android:name=".health.WorkoutActivity"
+            android:exported="false"
+            android:theme="@style/HealthTheme" />
+        <activity
+            android:name=".health.FlightActivity"
+            android:exported="false"
+            android:theme="@style/HealthTheme" />
         <receiver android:name=".services.PhoneStateReceiver"
             android:exported="true">
             <intent-filter>

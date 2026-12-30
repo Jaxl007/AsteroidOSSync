@@ -25,6 +25,8 @@ gson = { group = "com.google.code.gson", name = "gson", version.ref = "gson" }
 osmdroid-android = { group = "org.osmdroid", name = "osmdroid-android", version.ref = "osmdroid" }
 nordic-scanner = { group = "no.nordicsemi.android.support.v18", name = "scanner", version.ref = "nordicScanner" }
 nordic-ble = { group = "no.nordicsemi.android", name = "ble", version.ref = "nordicBle" }
+androidx-swiperefreshlayout = { group = "androidx.swiperefreshlayout", name = "swiperefreshlayout", version = "1.1.0" }
+json = { group = "org.json", name = "json", version = "20240303" }
 junit = { group = "junit", name = "junit", version.ref = "junit" }
 robolectric = { group = "org.robolectric", name = "robolectric", version.ref = "robolectric" }
 

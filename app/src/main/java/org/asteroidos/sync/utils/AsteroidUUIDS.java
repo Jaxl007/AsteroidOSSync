@@ -33,6 +33,13 @@ public class AsteroidUUIDS {
     public static final UUID TIME_SERVICE_UUID          = UUID.fromString("00005071-0000-0000-0000-00A57E401D05");
     public static final UUID TIME_SET_CHAR              = UUID.fromString("00005001-0000-0000-0000-00A57E401D05");
 
+    // Health data + watch settings (dace port, asteroid-btsyncd HealthService)
+    public static final UUID HEALTH_SERVICE_UUID        = UUID.fromString("0000A071-0000-0000-0000-00A57E401D05");
+    public static final UUID HEALTH_REQUEST             = UUID.fromString("0000A001-0000-0000-0000-00A57E401D05");
+    public static final UUID HEALTH_CONTENT             = UUID.fromString("0000A002-0000-0000-0000-00A57E401D05");
+    public static final UUID HEALTH_SETTINGS            = UUID.fromString("0000A003-0000-0000-0000-00A57E401D05");
+    public static final UUID HEALTH_PUSH                = UUID.fromString("0000A004-0000-0000-0000-00A57E401D05");
+
     // ScreenshotService
     public static final UUID SCREENSHOT_SERVICE_UUID    = UUID.fromString("00006071-0000-0000-0000-00A57E401D05");
     public static final UUID SCREENSHOT_REQUEST         = UUID.fromString("00006001-0000-0000-0000-00A57E401D05");

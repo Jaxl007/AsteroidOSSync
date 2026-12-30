@@ -129,6 +129,9 @@ public class DeviceDetailFragment extends Fragment {
             requireActivity().sendBroadcast(ipost);
         });
 
+        view.findViewById(R.id.card_view_health).setOnClickListener(v ->
+                startActivity(new Intent(requireContext(), org.asteroidos.sync.health.HealthActivity.class)));
+
         CardView screenshotCard = view.findViewById(R.id.card_view3);
         screenshotCard.setOnClickListener(view1 -> requireActivity().sendBroadcast(
                 new Intent("org.asteroidos.sync.SCREENSHOT_REQUEST_LISTENER").setPackage(requireActivity().getPackageName())));

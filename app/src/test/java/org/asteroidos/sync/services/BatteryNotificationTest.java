@@ -116,7 +116,7 @@ public class BatteryNotificationTest {
     @Test public void unnamedDeviceFallsBackToAppName() {
         Shadows.shadowOf(device).setName(null);
         service.onDeviceConnected(device);
-        assertEquals("AsteroidOS Sync", title());
+        assertEquals("TicWatch Health Sync (experimental)", title());
         assertEquals("Connected", text());
     }
 }

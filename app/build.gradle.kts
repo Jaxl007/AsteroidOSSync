@@ -6,11 +6,11 @@ android {
     compileSdk = 34
 
     defaultConfig {
-        applicationId = "org.asteroidos.sync"
+        applicationId = "org.asteroidos.sync.ticwatchhealth"
         minSdk = 24
         targetSdk = 34
         versionCode = 30
-        versionName = "0.30"
+        versionName = "0.30-ticwatch-health-1"
     }
     buildTypes {
         named("release") {
@@ -40,6 +40,7 @@ android {
     }
     testOptions {
         unitTests.isIncludeAndroidResources = true
+        unitTests.isReturnDefaultValues = true   // android.util.Log in HealthStore
     }
     lint {
         checkReleaseBuilds = true
@@ -52,8 +53,10 @@ dependencies {
     implementation(fileTree(mapOf("dir" to "libs", "include" to listOf("*.jar"))))
     testImplementation(libs.junit)
     testImplementation(libs.robolectric)
+    testImplementation(libs.json)   // android.jar only has stubs
     implementation(libs.androidx.appcompat)
     implementation(libs.androidx.cardview)
+    implementation(libs.androidx.swiperefreshlayout)
     implementation(libs.material)
     // EasyWeather is vendored under src/main/lib/easyweather (see its README);
     // these are the runtime dependencies it needs, from Maven Central.

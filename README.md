@@ -1,3 +1,33 @@
+# TicWatch Health Sync (experimental)
+
+An unofficial, experimental version of [AsteroidOS Sync](https://github.com/AsteroidOS/AsteroidOSSync) with health screens for the **TicWatch Pro 5 Enduro**. It is not made or supported by the AsteroidOS project. Please don't report its problems there.
+
+**It doesn't do anything useful for health on its own yet.** The health screens need extra software on the watch that is not published yet. It builds on the [TicWatch Pro 5 port](https://github.com/AsteroidOS/meta-smartwatch/pull/351), which is still being reviewed. For everyday use, take the official app. There is no ready-made app to install here, only the source code.
+
+**What it adds**
+- Heart rate, steps, sleep, blood oxygen, heart rate variability and other readings from the watch, stored on the phone
+- Sleep stages and a readiness score, both estimates
+- Workouts with route, pace and GPX export, and flights
+- Alerts, for example for low readiness. They are on by default and can be turned off
+
+**Not medical advice.** The scores, sleep stages and alerts are estimates and have not been medically validated. Don't use them to make health decisions.
+
+**Privacy**
+- Health data is stored unencrypted in the app's private storage. It leaves the phone when you export it, and Android's own backup (for example to a Google account) may include it if that is turned on.
+- Workout maps are loaded from OpenStreetMap, so its servers can see which area you look at.
+- For a faster GPS start on the watch, the app downloads satellite data from `xtracloud.net` (Qualcomm), and sends the phone's last known location to the watch over Bluetooth. This starts only after the watch has sent health data.
+- The features of the official app, such as weather, work as they do there.
+
+**What was tested**
+- The debug app builds and all 55 unit tests pass, 40 of them for the health features. Built with compileSdk 36 because 34 wasn't installed; that is not part of this code.
+- An earlier version of the health features is in use on one phone and watch. This version, moved onto AsteroidOS Sync 0.30, has not been run on a phone or watch yet.
+
+**AI disclosure:** I'm not a programmer. Claude Code (an AI) wrote the added code and this text, and I can't judge the code myself.
+
+The license is the same as for AsteroidOS Sync: GPLv3. The original README follows.
+
+---
+
 [![Contributors][contributors-shield]][contributors-url]
 [![Stargazers][stars-shield]][stars-url]
 [![Issues][issues-shield]][issues-url]

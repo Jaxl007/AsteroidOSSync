@@ -18,4 +18,15 @@
 
     <style name="AppTheme.PopupOverlay" parent="ThemeOverlay.AppCompat.Light" />
 
+    <!-- Health dashboard (dark, Material 3 widgets) -->
+    <style name="HealthTheme" parent="Theme.Material3.Dark.NoActionBar">
+        <item name="colorPrimary">#F5A524</item>
+        <item name="colorOnPrimary">#000000</item>
+        <item name="colorSecondary">#F5A524</item>
+        <item name="android:windowBackground">#0D1117</item>
+        <item name="colorSurface">#161B22</item>
+        <item name="android:statusBarColor">#0D1117</item>
+        <item name="android:navigationBarColor">#0D1117</item>
+    </style>
+
 </resources>
